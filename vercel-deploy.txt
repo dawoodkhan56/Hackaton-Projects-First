@@ -1,0 +1,10 @@
+# Deployment script for Vercel
+
+# The build command should be:
+npm run build
+
+# The output directory is:
+build/
+
+# Environment variables (if needed):
+# NODE_VERSION=18
